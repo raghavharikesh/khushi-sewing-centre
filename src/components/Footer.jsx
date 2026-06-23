@@ -42,8 +42,8 @@ export default function Footer({ onNav }) {
           <div>
             <div className="text-white font-semibold text-sm mb-3">Contact</div>
             <div className="space-y-2 text-sm">
-              <p>📍 Lajpat Nagar, New Delhi – 110024</p>
-              <p>💬 +91 98765 43210</p>
+              <p>📍 Jarara, Khurja, Bulandshahar, UP–203131</p>
+              <p>💬 +91 6369XXXXXX</p>
               <p>📸 @khushisewingcentre</p>
               <p>🕐 Mon–Sat: 10am – 7pm</p>
             </div>
